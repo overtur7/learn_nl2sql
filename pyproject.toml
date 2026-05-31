@@ -1,0 +1,28 @@
+[project]
+name = "learn-nl2sql"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncmy>=0.2.11",
+    "cryptography>=48.0.0",
+    "elasticsearch[async]>=8,<9",
+    "fastapi[standard]>=0.136.3",
+    "huggingface-hub>=1.16.4",
+    "jieba>=0.42.1",
+    "langchain>=1.3.2",
+    "langchain-community>=0.4.2",
+    "langchain-huggingface>=1.2.2",
+    "langchain-openai>=1.2.2",
+    "langgraph>=1.2.2",
+    "loguru>=0.7.3",
+    "nvidia-ml-py>=13.595.45",
+    "omegaconf>=2.3.0",
+    "pyyaml>=6.0.3",
+    "qdrant-client==1.16.0",
+    "scikit-learn>=1.8.0",
+    "sqlalchemy>=2.0.50",
+    "torch>=2.12.0",
+    "xinference>=1.5.1",
+]
